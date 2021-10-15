@@ -3,8 +3,7 @@
 What is the resulting concentration of 10 grams of NaCl in 10 liters of solution, expressed in uM?
 
 10 (g)              # mass of solid used
-58.44 (Da) /        # MW of NaCl 58.44 g/mol
-/                   # divide the two quantities, result is (mol) of NaCl in solution
+58.44 (Da) /        # divide by MW, result is (mol) of NaCl in solution
 10 (l) /            # compute the molarity, in (mol)(l)-1
 (uM) p              # display the result in (uM) unit.
 
