@@ -7,6 +7,10 @@ What is the resulting concentration of 10 grams of NaCl in 10 liters of solution
 /                   # divide the two quantities, result is (mol) of NaCl in solution
 10 (l) /            # compute the molarity, in (mol)(l)-1
 (uM) p              # display the result in (uM) unit.
+
+
+Out[0]:
+17111.567420 (uM)
 ```
 
 ## Question 2
@@ -20,4 +24,8 @@ What is the mass of a 100uM 10-nt ssDNA in a 10 uL solution, expressed in nanogr
 10 (ul) 100 (uM) *                 # compute the moles of DNA in the solution
 *                                  # multiple by MW to get the mass of DNA
 (ng) p                             # display the result in (ng) unit
+
+
+Out[1]:
+3116.000000 (ng)
 ```
