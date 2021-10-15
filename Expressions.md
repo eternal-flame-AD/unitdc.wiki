@@ -59,8 +59,6 @@ The following operators are defined, functionality is equivalent to `dc` unless 
 
 `d`
 
-`r`
-
 `v`
 
 `p`
@@ -81,3 +79,4 @@ The following operators are defined, functionality is equivalent to `dc` unless 
 
 `/`
 
+`r`
