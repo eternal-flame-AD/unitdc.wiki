@@ -29,3 +29,14 @@ What is the mass of a 100uM 10-nt ssDNA in a 10 uL solution, expressed in nanogr
 Out[1]:
 3116.000000 (ng)
 ```
+
+## Question 3
+
+```
+What is the number of DNA molecules per 1 uL in a 50 uL PCR reaction containing 10 ng template DNA with a MW of 300k dalton?
+
+300e3 (g) 1 (mol) / # MW of DNA
+10 (ng) r /         # moles of DNA
+(1) 6.02e23 *       # force clear unit, then multiply by avogadro constant
+50 (ul) / p         # divide by volume
+```
