@@ -37,9 +37,9 @@ If the top of the stack already has a quantity: _unitdc_ will check if they are 
 
 To forcefully interpret an existing quantity with unit as another unit, convert it into `no unit`(`(1) operator`) and then convert back to the desired unit. 
 
-### Unit Alias
+### Derived Units
 
-An _unit alias_ follows the same syntax as an _unit_, but internally handled as a combination of base units.
+An _derived unit_ follows the same syntax as an _unit_, but internally handled as a combination of base units.
 
 The following units are defined automatically:
 
