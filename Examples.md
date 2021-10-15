@@ -39,4 +39,7 @@ What is the number of DNA molecules per 1 uL in a 50 uL PCR reaction containing 
 10 (ng) r /         # moles of DNA
 (1) 6.02e23 *       # force clear unit, then multiply by avogadro constant
 50 (ul) / p         # divide by volume
+
+Out[2]:
+401333333.333333 (ul)-1 
 ```
