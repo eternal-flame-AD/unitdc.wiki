@@ -44,6 +44,7 @@ An _derived unit_ follows the same syntax as an _unit_, but internally handled a
 The following units are defined automatically:
 
 - Molar: `M` = `1 (mol) 1 (l) /`. `mM` `uM` `nM` `pM`.
+- Dalton: `Da` = `1 (g) 1 (mol) /`. `kDa`
 - Mass:  `mg` `ug` `ng` `pg`.
 - Volume:  `dl` `ml` `ul` `nl`.
 - Length: `cm` `mm` `um` `nm`.
