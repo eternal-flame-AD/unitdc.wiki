@@ -81,3 +81,10 @@ The following operators are defined, functionality is equivalent to `dc` unless 
 `/`
 
 `r`
+
+## Macros
+
+There are two macros defined:
+
+- `@base(xxx)` defines `xxx` as a base unit.
+- `@derived(xxx)` pops two values on the stack, the first one is the `scale` and the second one is the `offset`, and defines `xxx` to be a derived unit equivalent to `scale` * x + `offset`.
